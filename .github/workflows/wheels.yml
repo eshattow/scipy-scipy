@@ -44,9 +44,9 @@ jobs:
     name: BLD > ${{ matrix.python }}-${{ matrix.buildplat[1] }}-${{ matrix.buildplat[2] }}-${{ matrix.buildplat[3] }}
     needs: get_commit_message
     runs-on: ${{ matrix.buildplat[0] }}
-    if: >
-      needs.get_commit_message.outputs.message == 1
-      && (github.repository == 'scipy/scipy' || github.repository == '')
+#    if: >
+#      needs.get_commit_message.outputs.message == 1
+#      && (github.repository == 'scipy/scipy' || github.repository == '')
     strategy:
       # Ensure that a wheel builder finishes even if another fails
       fail-fast: false
